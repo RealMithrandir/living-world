@@ -4,9 +4,9 @@ The list of Living cities: live miniatures of real places, built by different pe
 
 It started with [Living Boston](https://github.com/RealMithrandir/living-boston), a 3D model of Greater Boston where the trains, ships,
 planes, weather and tide are the real ones, moving now. People then began building their own places, and sharing related
-projects they had already made. This repository keeps track of them, and will become the globe at world.pja.fyi that shows them all.
+projects they had already made. This repository keeps track of them, and world.pja.fyi will become the globe that shows them all.
 
-**See the list: [realmithrandir.github.io/living-world](https://realmithrandir.github.io/living-world/)**
+**See the list: [world.pja.fyi](https://world.pja.fyi)**
 
 ## Add a city
 
@@ -72,7 +72,7 @@ That is the whole bar. It does not have to be finished. A related project only n
 The list is published as one file, rebuilt on every change:
 
 ```
-https://realmithrandir.github.io/living-world/cities.json
+https://world.pja.fyi/cities.json
 ```
 
 ```json
