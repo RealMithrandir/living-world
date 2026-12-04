@@ -1,0 +1,40 @@
+name: Add or ask for a city
+description: List a city you are building, or ask for one you would like to see. No code needed.
+title: "City: "
+labels: ["city"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: City or place
+      placeholder: Dublin, Ireland
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - I would like to see this city (nobody has started)
+        - I am building it
+        - It is live
+        - Change or remove an entry
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Site
+      description: If it is live.
+      placeholder: https://
+  - type: input
+    id: repo
+    attributes:
+      label: Code
+      description: If there is any yet.
+      placeholder: https://github.com/
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: A sentence about what is in it, how you would like to be credited, or what the place publishes that would make it good.

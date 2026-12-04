@@ -1,0 +1,12 @@
+{
+  "name": "Montréal",
+  "place": "Québec, Canada",
+  "country": "CA",
+  "lat": 45.5019,
+  "lon": -73.5674,
+  "status": "building",
+  "repo": "https://github.com/marcgauthier0/living-montreal",
+  "maintainers": [{ "github": "marcgauthier0" }],
+  "summary": "Montréal vivant: a 3D atlas of the agglomeration with current mobility, weather and public service data.",
+  "added": "2026-12-04"
+}

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions about building a city
+    url: https://github.com/RealMithrandir/living-boston/discussions
+    about: How the code works, what a place needs, and what others have run into.

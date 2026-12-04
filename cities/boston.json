@@ -1,0 +1,14 @@
+{
+  "name": "Boston",
+  "place": "Massachusetts, United States",
+  "country": "US",
+  "lat": 42.3554,
+  "lon": -71.0605,
+  "status": "live",
+  "url": "https://boston.pja.fyi",
+  "repo": "https://github.com/RealMithrandir/living-boston",
+  "maintainers": [{ "github": "RealMithrandir" }],
+  "summary": "Greater Boston with its real trains, buses, ships and planes, the tide in the harbor and about 150 open data feeds.",
+  "image": "https://boston.pja.fyi/media/social.jpg",
+  "added": "2026-12-04"
+}

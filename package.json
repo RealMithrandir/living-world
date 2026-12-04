@@ -1,0 +1,12 @@
+{
+  "name": "living-world",
+  "private": true,
+  "type": "module",
+  "description": "The list of Living cities, and the page that shows them.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "test": "node --test tools/",
+    "build": "node tools/check.mjs && node tools/build.mjs"
+  }
+}

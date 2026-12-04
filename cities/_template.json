@@ -1,0 +1,14 @@
+{
+  "name": "Your City",
+  "place": "Region, Country",
+  "country": "XX",
+  "lat": 0.0,
+  "lon": 0.0,
+  "status": "building",
+  "url": "https://your.site",
+  "repo": "https://github.com/you/living-your-city",
+  "maintainers": [{ "name": "Your name (optional)", "github": "your-handle" }],
+  "summary": "One sentence about what is in it.",
+  "image": "images/your-city.jpg",
+  "added": "2026-01-31"
+}
