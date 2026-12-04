@@ -9,7 +9,7 @@ export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 /** living: a live 3D miniature of the place in the manner of Living Boston. related: other work on the same place's open data. */
 export const KINDS = ['living', 'related'];
 export const STATUSES = ['building', 'live'];
-const PLACE_KEYS = ['name', 'place', 'country', 'lat', 'lon', 'added', 'projects'];
+const PLACE_KEYS = ['name', 'place', 'country', 'lat', 'lon', 'tz', 'added', 'projects'];
 const PROJECT_KEYS = ['title', 'kind', 'status', 'url', 'repo', 'maintainers', 'summary', 'image', 'added'];
 const PERSON_KEYS = ['name', 'github', 'url'];
 const IMAGE_MAX = 500 * 1024, PROJECTS_MAX = 12;
@@ -21,6 +21,7 @@ const web = (v) => {
 };
 const day = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v));
 const plain = (v) => v && typeof v === 'object' && !Array.isArray(v);
+const zone = (v) => { if (typeof v !== 'string' || !/^[A-Za-z_]+(\/[A-Za-z0-9_+-]+)+$/.test(v)) return false; try { new Intl.DateTimeFormat('en', { timeZone: v }); return true; } catch { return false; } };
 
 function people(list, at, p) {
   if (!Array.isArray(list) || list.length > 8) return void p.push(`${at}"maintainers" must be a list of up to 8 people`);
@@ -71,6 +72,7 @@ export function problems(id, c) {
   if (typeof c.lat !== 'number' || !(c.lat >= -90 && c.lat <= 90)) p.push('"lat" must be a number from -90 to 90');
   if (typeof c.lon !== 'number' || !(c.lon >= -180 && c.lon <= 180)) p.push('"lon" must be a number from -180 to 180');
   if (c.lat === 0 && c.lon === 0) p.push('"lat" and "lon" are still the template values');
+  if (c.tz !== undefined && !zone(c.tz)) p.push('"tz" must be a time zone name, like "America/New_York" or "Europe/Dublin"');
   if (!day(c.added)) p.push('"added" is required: the date the place joined the list, as YYYY-MM-DD');
   if (c.projects !== undefined) {
     if (!Array.isArray(c.projects) || c.projects.length > PROJECTS_MAX) p.push(`"projects" must be a list of up to ${PROJECTS_MAX} projects`);

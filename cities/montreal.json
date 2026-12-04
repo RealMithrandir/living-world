@@ -4,6 +4,7 @@
   "country": "CA",
   "lat": 45.5019,
   "lon": -73.5674,
+  "tz": "America/Toronto",
   "added": "2026-12-04",
   "projects": [
     {

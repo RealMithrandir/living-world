@@ -4,6 +4,7 @@
   "country": "US",
   "lat": 42.3554,
   "lon": -71.0605,
+  "tz": "America/New_York",
   "added": "2026-12-04",
   "projects": [
     {

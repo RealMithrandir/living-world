@@ -4,6 +4,7 @@
   "country": "AU",
   "lat": -33.8688,
   "lon": 151.2093,
+  "tz": "Australia/Sydney",
   "added": "2026-12-04",
   "projects": [
     {

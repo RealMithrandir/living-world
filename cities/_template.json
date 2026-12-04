@@ -4,6 +4,7 @@
   "country": "XX",
   "lat": 0.0,
   "lon": 0.0,
+  "tz": "Continent/City",
   "added": "2026-01-31",
   "projects": [
     {

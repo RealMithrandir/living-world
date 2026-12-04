@@ -4,5 +4,6 @@
   "country": "US",
   "lat": 32.7767,
   "lon": -96.797,
+  "tz": "America/Chicago",
   "added": "2026-12-04"
 }

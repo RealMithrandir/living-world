@@ -26,6 +26,7 @@ test('markup is refused in text', () => { assert.equal(badP({ summary: 'a <b>bol
 test('unknown fields are refused', () => { assert.equal(bad({ extra: 1 }).length, 1); assert.equal(badP({ extra: 1 }).length, 1); });
 test('coordinates are checked', () => { assert.equal(bad({ lat: 123 }).length, 1); assert.equal(bad({ lon: '2.3' }).length, 1); assert.ok(bad({ lat: 0, lon: 0 }).length > 0); });
 test('a handle is a handle', () => { assert.equal(badP({ maintainers: [{ github: '@someone' }] }).length, 1); assert.equal(badP({ maintainers: [{}] }).length, 1); });
+test('time zones are real ones', () => { assert.deepEqual(bad({ tz: 'Europe/Dublin' }), []); assert.equal(bad({ tz: 'Mars/Olympus' }).length, 1); assert.equal(bad({ tz: 'EST' }).length, 1); });
 test('file names are ids', () => { assert.equal(problems('New York', place).length, 1); assert.deepEqual(problems('new-york', place), []); });
 test('images are a file here or an https address', () => { assert.deepEqual(badP({ image: 'https://example.org/a.jpg' }), []); assert.equal(badP({ image: '../secret.png' }).length, 1); assert.equal(badP({ image: 'images/not-there.jpg' }).length, 1); });
 test('the same site cannot be listed twice', () => assert.equal(new Set(load().cities.flatMap((c) => c.projects.map((j) => j.url)).filter(Boolean)).size, load().cities.flatMap((c) => c.projects).filter((j) => j.url).length));

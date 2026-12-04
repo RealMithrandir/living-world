@@ -4,6 +4,7 @@
   "country": "US",
   "lat": 30.2672,
   "lon": -97.7431,
+  "tz": "America/Chicago",
   "added": "2026-12-04",
   "projects": [
     {
@@ -12,6 +13,7 @@
       "status": "live",
       "url": "https://perchmap.com",
       "summary": "3D civic maps of Austin with live city data. Also covers New York City, Washington DC and Seattle.",
+      "image": "images/austin.jpg",
       "added": "2026-12-04"
     }
   ]

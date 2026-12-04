@@ -4,6 +4,7 @@
   "country": "FR",
   "lat": 48.8566,
   "lon": 2.3522,
+  "tz": "Europe/Paris",
   "added": "2026-12-04",
   "projects": [
     {
@@ -17,6 +18,7 @@
         }
       ],
       "summary": "Paris and its suburbs from Versailles to Roissy: buildings, terrain, streets, trees and the Seine.",
+      "image": "images/paris.jpg",
       "added": "2026-12-04"
     }
   ]
