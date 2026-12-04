@@ -1,0 +1,24 @@
+{
+  "name": "Dublin",
+  "place": "County Dublin, Ireland",
+  "country": "IE",
+  "lat": 53.3498,
+  "lon": -6.2603,
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Dublin",
+      "kind": "living",
+      "status": "live",
+      "url": "https://dublin.horgan.net",
+      "repo": "https://github.com/seanhorgan/living-dublin",
+      "maintainers": [
+        {
+          "github": "seanhorgan"
+        }
+      ],
+      "summary": "County Dublin with DART trains, flights into Dublin Airport, the tide in Dublin Bay, the Liffey and weather.",
+      "added": "2026-12-04"
+    }
+  ]
+}

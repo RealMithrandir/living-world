@@ -4,11 +4,36 @@
   "country": "US",
   "lat": 42.3554,
   "lon": -71.0605,
-  "status": "live",
-  "url": "https://boston.pja.fyi",
-  "repo": "https://github.com/RealMithrandir/living-boston",
-  "maintainers": [{ "github": "RealMithrandir" }],
-  "summary": "Greater Boston with its real trains, buses, ships and planes, the tide in the harbor and about 150 open data feeds.",
-  "image": "https://boston.pja.fyi/media/social.jpg",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Boston",
+      "kind": "living",
+      "status": "live",
+      "url": "https://boston.pja.fyi",
+      "repo": "https://github.com/RealMithrandir/living-boston",
+      "maintainers": [
+        {
+          "github": "RealMithrandir"
+        }
+      ],
+      "summary": "Greater Boston with its real trains, buses, ships and planes, the tide in the harbor and about 150 open data feeds.",
+      "image": "https://boston.pja.fyi/media/social.jpg",
+      "added": "2026-12-04"
+    },
+    {
+      "title": "A city, building by building",
+      "kind": "related",
+      "status": "live",
+      "url": "https://eugenehp.github.io/maps/?city=boston",
+      "repo": "https://github.com/eugenehp/maps",
+      "maintainers": [
+        {
+          "github": "eugenehp"
+        }
+      ],
+      "summary": "Boston's building history as an interactive 3D map.",
+      "added": "2026-12-04"
+    }
+  ]
 }

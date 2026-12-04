@@ -1,0 +1,23 @@
+{
+  "name": "Utrecht",
+  "place": "Netherlands",
+  "country": "NL",
+  "lat": 52.0907,
+  "lon": 5.1214,
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Utrecht uit Open Data",
+      "kind": "related",
+      "status": "live",
+      "url": "https://robau.github.io/utrecht-open-data/",
+      "maintainers": [
+        {
+          "github": "robau"
+        }
+      ],
+      "summary": "How the old centre of Utrecht was rebuilt in 3D from open data, layer by layer. In Dutch.",
+      "added": "2026-12-04"
+    }
+  ]
+}

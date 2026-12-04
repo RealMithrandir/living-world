@@ -1,0 +1,23 @@
+{
+  "name": "Paris",
+  "place": "Île-de-France, France",
+  "country": "FR",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Paris",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-paris.fr",
+      "maintainers": [
+        {
+          "github": "tbo47"
+        }
+      ],
+      "summary": "Paris and its suburbs from Versailles to Roissy: buildings, terrain, streets, trees and the Seine.",
+      "added": "2026-12-04"
+    }
+  ]
+}

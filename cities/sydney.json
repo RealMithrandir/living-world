@@ -1,0 +1,22 @@
+{
+  "name": "Sydney",
+  "place": "New South Wales, Australia",
+  "country": "AU",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Sydney",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/viv3ka/living-sydney",
+      "maintainers": [
+        {
+          "github": "viv3ka"
+        }
+      ],
+      "added": "2026-12-04"
+    }
+  ]
+}

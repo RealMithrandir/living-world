@@ -4,10 +4,21 @@
   "country": "IE",
   "lat": 52.2713,
   "lon": -9.7026,
-  "status": "live",
-  "url": "https://tralee.horgan.net",
-  "repo": "https://github.com/seanhorgan/living-kerry",
-  "maintainers": [{ "github": "seanhorgan" }],
-  "summary": "County Kerry from Tralee outward: rail, flights, tides, rivers and weather.",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Kerry",
+      "kind": "living",
+      "status": "live",
+      "url": "https://kerry.horgan.net",
+      "repo": "https://github.com/seanhorgan/living-kerry",
+      "maintainers": [
+        {
+          "github": "seanhorgan"
+        }
+      ],
+      "summary": "County Kerry from Tralee outward: Irish Rail, flights, Atlantic tides, rivers and weather.",
+      "added": "2026-12-04"
+    }
+  ]
 }

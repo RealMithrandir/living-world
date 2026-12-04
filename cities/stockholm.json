@@ -1,0 +1,24 @@
+{
+  "name": "Stockholm",
+  "place": "Sweden",
+  "country": "SE",
+  "lat": 59.3293,
+  "lon": 18.0686,
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Hus för hus",
+      "kind": "related",
+      "status": "live",
+      "url": "https://husforhus.se",
+      "repo": "https://github.com/amirelion/husforhus",
+      "maintainers": [
+        {
+          "github": "amirelion"
+        }
+      ],
+      "summary": "Every building in Stockholm in 3D, coloured by when it was built.",
+      "added": "2026-12-04"
+    }
+  ]
+}
