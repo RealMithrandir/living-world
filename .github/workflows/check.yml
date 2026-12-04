@@ -9,5 +9,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node tools/check.mjs
-      - run: node --test tools/
+      - run: node --test tools/check.test.mjs
       - run: node tools/build.mjs

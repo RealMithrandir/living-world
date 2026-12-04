@@ -1,4 +1,4 @@
-// node --test tools/
+// node --test tools/check.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { problems, load } from './check.mjs';
