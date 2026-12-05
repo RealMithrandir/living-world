@@ -106,8 +106,10 @@ with a new `version`. Text in it was written by many people, so treat it as text
   listed is not an endorsement, and the maintainers of this list may decline or remove an entry.
 - **The first entries were added from public forks and links people shared**, and their pictures were taken from each project's
   public site. If one is yours, change it or ask for it to be removed, by pull request or issue.
-- **Starting a city?** Fork [Living Boston](https://github.com/RealMithrandir/living-boston) and read its notes on other cities.
-  Questions go to its [discussions](https://github.com/RealMithrandir/living-boston/discussions).
+- **Starting a city?** Fork [Living Boston](https://github.com/RealMithrandir/living-boston). A city is one folder there: one
+  command makes it and another builds its map from worldwide open data. Follow
+  [Start a city](https://github.com/RealMithrandir/living-boston/blob/main/docs/NEW_CITY.md). Questions go to its
+  [discussions](https://github.com/RealMithrandir/living-boston/discussions).
 
 The code here is [MIT](LICENSE). The list itself, the files in `cities/` and the published `cities.json`, is dedicated to the public
 domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Images belong to the people who made them.
