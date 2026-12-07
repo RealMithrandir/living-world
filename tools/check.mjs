@@ -11,6 +11,7 @@ export const KINDS = ['living', 'related'];
 export const STATUSES = ['building', 'live'];
 const PLACE_KEYS = ['name', 'place', 'country', 'lat', 'lon', 'tz', 'added', 'projects'];
 const PROJECT_KEYS = ['title', 'kind', 'status', 'url', 'repo', 'maintainers', 'summary', 'image', 'added'];
+/** name: what is shown. github: the handle, linked when there is no url. url: the person's own page, where the name links. */
 const PERSON_KEYS = ['name', 'github', 'url'];
 const IMAGE_MAX = 500 * 1024, PROJECTS_MAX = 12;
 
@@ -32,7 +33,8 @@ function people(list, at, p) {
     if (m.name === undefined && m.github === undefined) p.push(`${who} needs a "name" or a "github" handle`);
     if (m.name !== undefined && !text(m.name, 60)) p.push(`${who}: "name" must be plain text up to 60 characters`);
     if (m.github !== undefined && (typeof m.github !== 'string' || !/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$/.test(m.github))) p.push(`${who}: "github" is the handle alone, without @ or a link`);
-    if (m.url !== undefined && !web(m.url)) p.push(`${who}: "url" must be an https address`);
+    if (m.url !== undefined && !web(m.url)) p.push(`${who}: "url" must be an https address: your own page, where your name will link`);
+    if (m.github === 'your-handle' || /^your name\b/i.test(m.name ?? '') || /^https:\/\/your\.site\b/.test(m.url ?? '')) p.push(`${who} still holds the template's words: put your own, or take the line out`);
   });
 }
 
