@@ -2,7 +2,7 @@
   "name": "living-world",
   "private": true,
   "type": "module",
-  "description": "The list of Living cities, and the page that shows them.",
+  "description": "Live miniatures of real places, built by different people from open data.",
   "engines": { "node": ">=20" },
   "scripts": {
     "check": "node tools/check.mjs",

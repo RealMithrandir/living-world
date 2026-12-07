@@ -15,10 +15,12 @@
       "repo": "https://github.com/RealMithrandir/living-boston",
       "maintainers": [
         {
-          "github": "RealMithrandir"
+          "name": "Philip Anderson",
+          "github": "RealMithrandir",
+          "url": "https://pja.fyi"
         }
       ],
-      "summary": "Greater Boston with its real trains, buses, ships and planes, the tide in the harbor and about 150 open data feeds.",
+      "summary": "A miniature Boston that runs on the real city's data.",
       "image": "https://boston.pja.fyi/media/social.jpg",
       "added": "2026-12-04"
     },
