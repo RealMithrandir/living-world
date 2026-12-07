@@ -1,0 +1,20 @@
+/* Without scripts there is no globe. The page is then its list, in words: this sheet is loaded only inside <noscript>. */
+html,body{height:auto}
+body{overflow:auto}
+body::before,#globe,#pins,.credit,#b-list,#b-amb,.key,.mast .now,#card,#cap{display:none!important}
+.mast,#places,.foot{position:static;width:auto;max-width:720px;margin:0 auto;transform:none}
+.mast{padding:44px 22px 0;pointer-events:auto}
+.mast .lede{display:block}
+#places{padding:6px 22px 20px;overflow:visible;max-height:none;background:none;border:0;border-radius:0;backdrop-filter:none}
+#places h2{margin-top:30px;font-size:12px}
+#places li{margin:14px 0}
+#places li>a{display:block;padding:0;margin:0;font:500 21px/1.2 var(--serif);text-shadow:none}
+#places li>a:hover{background:none}
+#places .d,#places .t{display:none}
+#places .n{overflow:visible;white-space:normal}
+#places .c{font:13px var(--ui);margin-left:4px}
+#places .about{display:block}
+#places .about p{margin:3px 0;color:#f2eee5d9}
+.who{max-width:440px;margin-top:34px}
+.foot{padding:0 22px 48px}
+.foot .more{display:inline}

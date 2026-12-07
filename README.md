@@ -1,6 +1,8 @@
 # Living World
 
-The list of Living cities: live miniatures of real places, built by different people, most of them from the same open code.
+**Live miniatures of real places, built by different people from open data.** Most of them come from the same open code.
+
+By [Philip Anderson](https://pja.fyi).
 
 It started with [Living Boston](https://github.com/RealMithrandir/living-boston), a 3D model of Greater Boston where the trains, ships,
 planes, weather and tide are the real ones, moving now. People then began building their own places, and sharing related
@@ -63,7 +65,7 @@ Related projects are welcome. They are shown beside the living ones and marked a
 | `status` | required | `building` (there is code, no public site yet) or `live` (anyone can open it) |
 | `url` | live | The public site, https |
 | `repo` | building | Where the code is. Optional once live, and always appreciated. |
-| `maintainers` | living | A list of people, each with a `github` handle, a `name`, or both, and optionally a `url` |
+| `maintainers` | living | A list of people, each with a `github` handle, a `name`, or both. The `name` is what is shown. Add a `url` and the name links to your own page; without one it links to the GitHub profile. |
 | `summary` | optional | One plain sentence, up to 200 characters |
 | `image` | optional | A picture: `images/your-city.jpg` in this repository (up to 500 KB), or an https address |
 | `added` | required | The date the project joined the list, `YYYY-MM-DD` |

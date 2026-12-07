@@ -1,6 +1,7 @@
 // node --test tools/check.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { problems, load, standing } from './check.mjs';
 
 const proj = { title: 'Living Testville', kind: 'living', status: 'live', url: 'https://example.org', repo: 'https://example.org/code', maintainers: [{ github: 'someone' }], added: '2026-12-04' };
@@ -25,6 +26,18 @@ test('only https addresses', () => { for (const url of ['http://example.org', 'j
 test('markup is refused in text', () => { assert.equal(badP({ summary: 'a <b>bold</b> claim' }).length, 1); assert.equal(bad({ name: '<i>X</i>' }).length, 1); });
 test('unknown fields are refused', () => { assert.equal(bad({ extra: 1 }).length, 1); assert.equal(badP({ extra: 1 }).length, 1); });
 test('coordinates are checked', () => { assert.equal(bad({ lat: 123 }).length, 1); assert.equal(bad({ lon: '2.3' }).length, 1); assert.ok(bad({ lat: 0, lon: 0 }).length > 0); });
+test('a builder can show a name and link it to a page of their own', () => {
+  assert.deepEqual(badP({ maintainers: [{ name: 'Ada Example', github: 'someone', url: 'https://example.org/ada' }] }), []);
+  assert.deepEqual(badP({ maintainers: [{ name: 'Ada Example' }] }), []);
+  assert.equal(badP({ maintainers: [{ name: 'Ada Example', url: 'http://example.org' }] }).length, 1);
+  assert.equal(badP({ maintainers: [{ name: 'Ada <b>Example</b>' }] }).length, 1);
+  assert.equal(badP({ maintainers: [{ github: 'someone', link: 'https://example.org' }] }).length, 1);
+});
+test('the template\'s own words are not a builder', () => {
+  const t = JSON.parse(readFileSync(new URL('../cities/_template.json', import.meta.url), 'utf8')).projects[0].maintainers;
+  assert.ok(badP({ maintainers: t }).length >= 1);
+  assert.equal(badP({ maintainers: [{ github: 'your-handle' }] }).length, 1);
+});
 test('a handle is a handle', () => { assert.equal(badP({ maintainers: [{ github: '@someone' }] }).length, 1); assert.equal(badP({ maintainers: [{}] }).length, 1); });
 test('time zones are real ones', () => { assert.deepEqual(bad({ tz: 'Europe/Dublin' }), []); assert.equal(bad({ tz: 'Mars/Olympus' }).length, 1); assert.equal(bad({ tz: 'EST' }).length, 1); });
 test('file names are ids', () => { assert.equal(problems('New York', place).length, 1); assert.deepEqual(problems('new-york', place), []); });
