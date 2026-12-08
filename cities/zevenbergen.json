@@ -1,0 +1,24 @@
+{
+  "name": "Zevenbergen",
+  "place": "Noord-Brabant, Netherlands",
+  "country": "NL",
+  "lat": 51.645,
+  "lon": 4.605,
+  "tz": "Europe/Amsterdam",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Living Zevenbergen",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/mijndert/zevenbergen",
+      "maintainers": [
+        {
+          "github": "mijndert"
+        }
+      ],
+      "summary": "Zevenbergen and the polders around it, built from open data and lit by the real sky.",
+      "added": "2026-12-08"
+    }
+  ]
+}
