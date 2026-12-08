@@ -10,7 +10,8 @@
     {
       "title": "Living San Diego",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://sandiego.harrylayman.org",
       "repo": "https://github.com/harry-at-cognosa/living-san-diego",
       "maintainers": [
         {
@@ -18,7 +19,7 @@
           "github": "harry-at-cognosa"
         }
       ],
-      "summary": "A miniature San Diego on the Living Boston engine, just started; collaborators welcome.",
+      "summary": "A miniature San Diego with live aircraft, ships, weather and sky; transit and local feeds to come. Collaborators welcome.",
       "added": "2026-12-08"
     }
   ]
