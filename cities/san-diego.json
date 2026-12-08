@@ -1,0 +1,25 @@
+{
+  "name": "San Diego",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 32.7157,
+  "lon": -117.1611,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Living San Diego",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/harry-at-cognosa/living-san-diego",
+      "maintainers": [
+        {
+          "name": "Harry Layman",
+          "github": "harry-at-cognosa"
+        }
+      ],
+      "summary": "A miniature San Diego on the Living Boston engine, just started; collaborators welcome.",
+      "added": "2026-12-08"
+    }
+  ]
+}
