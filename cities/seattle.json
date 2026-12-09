@@ -1,0 +1,23 @@
+{
+  "name": "Seattle",
+  "place": "Washington, United States",
+  "country": "US",
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Living Seattle",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/waltercolindres/living-seattle",
+      "maintainers": [
+        {
+          "github": "waltercolindres"
+        }
+      ],
+      "added": "2026-12-08"
+    }
+  ]
+}

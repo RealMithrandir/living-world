@@ -1,0 +1,23 @@
+{
+  "name": "Vancouver",
+  "place": "British Columbia, Canada",
+  "country": "CA",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "tz": "America/Vancouver",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Living Vancouver",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/mattsname/living-vancouver",
+      "maintainers": [
+        {
+          "github": "mattsname"
+        }
+      ],
+      "added": "2026-12-08"
+    }
+  ]
+}

@@ -8,6 +8,20 @@
   "added": "2026-12-04",
   "projects": [
     {
+      "title": "Living Utrecht",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living.aprxi.com",
+      "maintainers": [
+        {
+          "name": "Anthony Potappel"
+        }
+      ],
+      "summary": "A living miniature of Utrecht and surroundings: every building measured, in the real light of the day.",
+      "image": "images/living-utrecht.jpg",
+      "added": "2026-12-08"
+    },
+    {
       "title": "Utrecht uit Open Data",
       "kind": "related",
       "status": "live",
