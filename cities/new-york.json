@@ -5,5 +5,19 @@
   "lat": 40.7128,
   "lon": -74.006,
   "tz": "America/New_York",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living New York",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/RealMithrandir/living-boston",
+      "maintainers": [
+        {
+          "github": "RealMithrandir"
+        }
+      ],
+      "added": "2026-12-09"
+    }
+  ]
 }
