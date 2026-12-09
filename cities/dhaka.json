@@ -1,0 +1,23 @@
+{
+  "name": "Dhaka",
+  "place": "Dhaka Division, Bangladesh",
+  "country": "BD",
+  "lat": 23.8103,
+  "lon": 90.4125,
+  "tz": "Asia/Dhaka",
+  "added": "2026-12-09",
+  "projects": [
+    {
+      "title": "Living Dhaka",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/RealMithrandir/living-boston",
+      "maintainers": [
+        {
+          "github": "RealMithrandir"
+        }
+      ],
+      "added": "2026-12-09"
+    }
+  ]
+}

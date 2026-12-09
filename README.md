@@ -64,7 +64,7 @@ Related projects are welcome. They are shown beside the living ones and marked a
 | `kind` | required | `living` or `related` |
 | `status` | required | `building` (there is code, no public site yet) or `live` (anyone can open it) |
 | `url` | live | The public site, https |
-| `repo` | building | Where the code is. Optional once live, and always appreciated. |
+| `repo` | building | Where the code is. Optional once live, and always appreciated. A project with no repository yet may name Living Boston's until it has one. |
 | `maintainers` | living | A list of people, each with a `github` handle, a `name`, or both. The `name` is what is shown. Add a `url` and the name links to your own page; without one it links to the GitHub profile. |
 | `summary` | optional | One plain sentence, up to 200 characters |
 | `image` | optional | A picture: `images/your-city.jpg` in this repository (up to 500 KB), or an https address |
