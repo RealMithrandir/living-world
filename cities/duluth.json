@@ -1,0 +1,26 @@
+{
+  "name": "Duluth",
+  "place": "Minnesota, United States",
+  "country": "US",
+  "lat": 46.7867,
+  "lon": -92.1005,
+  "tz": "America/Chicago",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Duluth temperature map",
+      "kind": "related",
+      "status": "live",
+      "url": "https://lampagj.github.io/duluth-temp/",
+      "maintainers": [
+        {
+          "name": "Graham Lampa",
+          "github": "lampagj"
+        }
+      ],
+      "summary": "Live temperature readings on 3D terrain.",
+      "image": "images/duluth.jpg",
+      "added": "2026-12-08"
+    }
+  ]
+}

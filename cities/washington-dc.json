@@ -1,0 +1,24 @@
+{
+  "name": "Washington, DC",
+  "place": "District of Columbia, United States",
+  "country": "US",
+  "lat": 38.9072,
+  "lon": -77.0369,
+  "tz": "America/New_York",
+  "added": "2026-12-08",
+  "projects": [
+    {
+      "title": "Living DC",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/asbadatala/living-dc",
+      "maintainers": [
+        {
+          "name": "Ankit Badatala",
+          "github": "asbadatala"
+        }
+      ],
+      "added": "2026-12-08"
+    }
+  ]
+}
