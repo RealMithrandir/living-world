@@ -31,7 +31,7 @@ Every place is one small file in [`cities/`](cities), holding the projects peopl
 - **Another project for a place already listed:** add it to the `projects` list in that place's file.
 - **A place you would like to see:** add the file with no `projects`. It shows as wanted until someone starts.
 
-Then open a pull request. A check runs and tells you if a field is off.
+Then open a pull request. A check runs and tells you if a field is off. A pull request from a fork can change `cities/` and `images/` only.
 
 Not comfortable with pull requests? [Open an issue](../../issues/new?template=city.yml) and we will add it for you.
 

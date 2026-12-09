@@ -8,6 +8,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      # A merge to main publishes the site, so a pull request from a fork may add or change places and pictures, nothing else.
+      # HEAD is the pull request merged into main, and its first parent is main.
+      - name: A pull request from a fork changes only cities/ and images/
+        if: github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          other=$(git diff --no-renames --name-only HEAD^1 HEAD | grep -v -E '^(cities|images)/' || true)
+          if [ -n "$other" ]; then
+            echo "::error::This pull request changes files outside cities/ and images/. A pull request from a fork can add or change a place in cities/ and a picture in images/, nothing else. For a change to the page or the tools, open an issue first."
+            echo "Files outside cities/ and images/:"
+            echo "$other"
+            exit 1
+          fi
       - run: node tools/check.mjs
       - run: node --test tools/check.test.mjs
       - run: node tools/build.mjs
