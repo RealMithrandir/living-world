@@ -1,0 +1,26 @@
+{
+  "name": "Vilvoorde",
+  "place": "Flanders, Belgium",
+  "country": "BE",
+  "lat": 50.9281,
+  "lon": 4.4247,
+  "tz": "Europe/Brussels",
+  "added": "2026-12-09",
+  "projects": [
+    {
+      "title": "Living Vilvoorde",
+      "kind": "living",
+      "status": "live",
+      "url": "https://vilvoordecity.vlaanderenvroeger.be",
+      "repo": "https://github.com/seowebsq/living-belgium",
+      "maintainers": [
+        {
+          "github": "seowebsq"
+        }
+      ],
+      "summary": "A small Flemish city with its real trains and buses, a card of public records for every building, running loops, and the ground on maps back to 1712. In Dutch.",
+      "image": "images/vilvoorde.jpg",
+      "added": "2026-12-09"
+    }
+  ]
+}
