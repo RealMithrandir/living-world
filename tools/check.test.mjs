@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { problems, load, standing } from './check.mjs';
+import { problems, load, standing, ENGINE } from './check.mjs';
 
 const proj = { title: 'Living Testville', kind: 'living', status: 'live', url: 'https://example.org', repo: 'https://example.org/code', maintainers: [{ github: 'someone' }], added: '2026-12-04' };
 const place = { name: 'Testville', place: 'Region, Country', country: 'IE', lat: 52.1, lon: -9.7, added: '2026-12-04' };
@@ -43,3 +43,7 @@ test('time zones are real ones', () => { assert.deepEqual(bad({ tz: 'Europe/Dubl
 test('file names are ids', () => { assert.equal(problems('New York', place).length, 1); assert.deepEqual(problems('new-york', place), []); });
 test('images are a file here or an https address', () => { assert.deepEqual(badP({ image: 'https://example.org/a.jpg' }), []); assert.equal(badP({ image: '../secret.png' }).length, 1); assert.equal(badP({ image: 'images/not-there.jpg' }).length, 1); });
 test('the same site cannot be listed twice', () => assert.equal(new Set(load().cities.flatMap((c) => c.projects.map((j) => j.url)).filter(Boolean)).size, load().cities.flatMap((c) => c.projects).filter((j) => j.url).length));
+test('only projects being built may share the engine\'s repository', () => {
+  const standIns = load().cities.flatMap((c) => c.projects).filter((j) => j.repo?.toLowerCase() === ENGINE);
+  assert.ok(standIns.filter((j) => j.status === 'live').length <= 1);
+});

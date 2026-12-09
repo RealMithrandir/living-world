@@ -14,6 +14,8 @@ const PROJECT_KEYS = ['title', 'kind', 'status', 'url', 'repo', 'maintainers', '
 /** name: what is shown. github: the handle, linked when there is no url. url: the person's own page, where the name links. */
 const PERSON_KEYS = ['name', 'github', 'url'];
 const IMAGE_MAX = 500 * 1024, PROJECTS_MAX = 12;
+/** The code every living project starts from. A project still being built may name it until it has a repository of its own. */
+export const ENGINE = 'https://github.com/realmithrandir/living-boston';
 
 const text = (v, max) => typeof v === 'string' && v.trim() === v && v.length > 0 && v.length <= max && !/[<>\u0000-\u001f]/.test(v);
 const web = (v) => {
@@ -102,6 +104,7 @@ export function load() {
     for (const j of c.projects ?? []) for (const k of ['url', 'repo']) {
       if (j[k] === undefined) continue;
       const key = k + ' ' + j[k].replace(/\/+$/, '').toLowerCase();
+      if (k === 'repo' && j.status === 'building' && key === 'repo ' + ENGINE) continue;
       if (seen.has(key)) errors.push(`${at}: the same "${k}" is already listed in ${seen.get(key)}`); else seen.set(key, at);
     }
     const { projects = [], ...rest } = c;
