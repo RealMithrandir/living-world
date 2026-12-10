@@ -10,14 +10,17 @@
     {
       "title": "Living DC",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-dc.fly.dev",
       "repo": "https://github.com/asbadatala/living-dc",
       "maintainers": [
         {
           "name": "Ankit Badatala",
-          "github": "asbadatala"
+          "github": "asbadatala",
+          "url": "https://ankitsdesk.vercel.app"
         }
       ],
+      "summary": "A miniature of Washington, DC that runs on the real city's data.",
       "added": "2026-12-08"
     }
   ]
