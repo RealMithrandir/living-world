@@ -1,0 +1,25 @@
+{
+  "name": "Brussels",
+  "place": "Belgium",
+  "country": "BE",
+  "lat": 50.8467,
+  "lon": 4.3525,
+  "tz": "Europe/Brussels",
+  "added": "2026-12-09",
+  "projects": [
+    {
+      "title": "Brussels Live",
+      "kind": "living",
+      "status": "live",
+      "url": "https://live.brusselvroeger.be",
+      "maintainers": [
+        {
+          "github": "seowebsq"
+        }
+      ],
+      "summary": "Brussels with its trams, buses, metro in its tunnels and trains, every building's year, old maps from 1712 on, and the city growing from 1800, in Dutch, French and English.",
+      "image": "images/brussels.jpg",
+      "added": "2026-12-09"
+    }
+  ]
+}
