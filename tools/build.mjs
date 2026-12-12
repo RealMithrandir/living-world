@@ -10,6 +10,8 @@ if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 
 const out = join(ROOT, 'dist'), SITE = 'https://world.pja.fyi', REPO = 'https://github.com/RealMithrandir/living-world', ADD = REPO + '#add-a-city';
 // what the page is, in one sentence: the subhead, the description for search and link previews, and the picture's caption
+// where a new city begins: the code to fork, its guide to building another place, and where to ask
+const ENGINE = 'https://github.com/RealMithrandir/living-boston', GUIDE = ENGINE + '/blob/main/docs/NEW_CITY.md', TALK = ENGINE + '/discussions';
 const WHAT = 'Live miniatures of real places, built by different people from open data.';
 // who keeps the globe, and the one email signup on the page: a plain form, posted in a new tab so the globe stays
 const BY = { name: 'Philip Anderson', url: 'https://pja.fyi' };
@@ -32,10 +34,10 @@ const n = (s) => cities.filter((c) => c.status === s).length;
 const who = (j) => (j.maintainers ?? []).map((m) => { const label = e(m.name ?? m.github), to = m.url ?? (m.github ? `https://github.com/${m.github}` : null); return to ? `<a href="${e(to)}">${label}</a>` : label; }).join(', ');
 const stop = (s) => (/[.!?]$/.test(s) ? s : s + '.');
 const words = (j) => `<p>${j.url ? `<a href="${e(j.url)}">${e(j.title)}</a>` : e(j.title)}${j.kind === 'related' ? ', a related project' : ''}${j.status === 'building' ? ', being built' : ''}.${j.summary ? ` ${e(stop(j.summary))}` : ''}${who(j) ? ` By ${who(j)}.` : ''}${j.repo ? ` <a href="${e(j.repo)}">Code</a>.` : ''}</p>`;
-const row = (c) => `<li><a href="#${e(c.id)}" data-id="${e(c.id)}" class="l-${look(c)}"><i class="d"></i><span class="n">${e(c.name)} <span class="c">${e(c.country)}</span></span>${c.tz ? `<span class="t" data-tz="${e(c.tz)}"></span>` : ''}</a><div class="about"><p>${e(c.place)}</p>${c.projects.map(words).join('')}</div></li>`;
+const row = (c) => `<li><a href="#${e(c.id)}" data-id="${e(c.id)}" class="l-${look(c)}"><i class="d"></i><span class="n">${e(c.name)} <span class="c">${e(c.country)}</span></span>${c.tz ? `<span class="t" data-tz="${e(c.tz)}"></span>` : ''}</a><div class="about"><p>${e(c.place)}</p>${c.projects.map(words).join('')}${c.status === 'wanted' ? '<p>Nobody has started this one. <a href="#start">Start this city</a></p>' : ''}</div></li>`;
 const group = (status, title) => { const l = cities.filter((c) => c.status === status); return l.length ? `<h2>${title} <span>${l.length}</span></h2><ul>${l.map(row).join('')}</ul>` : ''; };
 
-const data = JSON.stringify({ add: ADD, cities }).replace(/</g, '\\u003c');
+const data = JSON.stringify({ cities }).replace(/</g, '\\u003c');
 const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Living World', description: WHAT, url: SITE + '/', author: { '@type': 'Person', name: BY.name, url: BY.url } }).replace(/</g, '\\u003c');
 const shot = existsSync(join(out, 'img/social.jpg'));
 // the same family as Living Boston's icon: its dark square, its sea blue and its gold
@@ -68,13 +70,26 @@ ${shot ? `<meta property="og:image" content="${SITE}/img/social.jpg">
 <link rel="preload" href="${v('fonts/newsreader-latin-500-normal.woff2').split('?')[0]}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${v('style.css')}">
 <noscript><link rel="stylesheet" href="${v('plain.css')}"></noscript>
-<canvas id="globe" aria-hidden="true" data-day2="${v('img/earth-day-2k.jpg')}" data-night2="${v('img/earth-night-2k.jpg')}" data-day4="${v('img/earth-day-4k.jpg')}" data-night4="${v('img/earth-night-4k.jpg')}"></canvas>
-<div id="pins"></div>
 <header class="mast">
 <h1>Living World</h1>
 <p class="lede">${e(WHAT)}</p>
 <p class="now" id="now"></p>
+<p class="cta"><a class="go" href="#start">Start a city</a> <a class="alt" href="${ADD}" rel="noopener">List a city</a></p>
 </header>
+<section id="start" aria-labelledby="start-h" hidden>
+<a class="x" href="#" aria-label="Close">×</a>
+<p class="kick">Build your own</p>
+<h2 id="start-h" tabindex="-1">Start a city</h2>
+<p>Most places here run on Living Boston's code with their own data. Three steps:</p>
+<ol class="steps" role="list">
+<li><h3>Fork Living Boston</h3><p>It is the open code these cities are built from.</p><p class="acts"><a class="go" href="${ENGINE}" rel="noopener">Fork Living Boston</a></p></li>
+<li><h3>Swap in your city's data</h3><p>A city is just a folder of data. The <a href="${GUIDE}" rel="noopener">notes on building other cities</a> take you from coordinates to your own streets.</p></li>
+<li><h3>List it on the globe</h3><p><a href="${ADD}" rel="noopener">Add your city to the list</a> and it appears here. You can list it while it is still being built.</p></li>
+</ol>
+<p class="ask">Questions? Ask in the <a href="${TALK}" rel="noopener">Living Boston discussions</a>.</p>
+</section>
+<canvas id="globe" aria-hidden="true" data-day2="${v('img/earth-day-2k.jpg')}" data-night2="${v('img/earth-night-2k.jpg')}" data-day4="${v('img/earth-day-4k.jpg')}" data-night4="${v('img/earth-night-4k.jpg')}"></canvas>
+<div id="pins"></div>
 <nav id="places" aria-label="Places">
 ${group('live', 'Live')}
 ${group('building', 'Being built')}
@@ -96,7 +111,6 @@ ${group('wanted', 'Wanted')}
 <footer class="foot">
 <button id="b-list" type="button">${cities.length} places</button>
 <button id="b-amb" type="button" title="A slow tour of the live places (M)">Ambient</button>
-<a class="more" href="${ADD}" rel="noopener">Add a place</a>
 <a class="more" href="cities.json">Data</a>
 <a class="more" href="${REPO}" rel="noopener">About</a>
 <a class="by" href="${e(BY.url)}" rel="author">by ${e(BY.name)}</a>
