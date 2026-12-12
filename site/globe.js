@@ -42,15 +42,15 @@ const TOUR = PLACES.filter((p) => p.status === 'live').sort((a, b) => a.lon - b.
 // ---------------------------------------------------------------- view
 const view = { lat: 24, lon: -40, dist: 5.2, sx: 0, sy: 0, tsx: 0, tsy: 0, vlon: 0, vlat: 0 };
 let W = 1, H = 1, scale = 1, selected = null, ambient = null, fly = null, idleAt = 0, wide = 5.2, near = 2.35, room = [0, 0, 1, 1];
-const canvas = $('#globe'), pins = $('#pins'), card = $('#card'), nav = $('#places'), cap = $('#cap');
+const canvas = $('#globe'), pins = $('#pins'), card = $('#card'), how = $('#start'), mast = $('.mast'), nav = $('#places'), cap = $('#cap');
 const phone = () => innerWidth < 760;
 
 /** The part of the window the globe has to itself, and the distances that fit it. */
 function frame() {
   W = innerWidth; H = innerHeight;
-  const open = selected && !ambient;
+  const sheet = selected ? card : how, open = !sheet.hidden && !ambient;
   let l = 0, r = W, t = 0, b = H;
-  if (ambient) { /* the whole window */ } else if (phone()) { t = 70; b = open ? H - Math.min(H * 0.56, card.offsetHeight || H * 0.5) : H - 56; } else { l = Math.min(300, nav.offsetWidth + 28); r = open ? W - 420 : W; }
+  if (ambient) { /* the whole window */ } else if (phone()) { t = mast.offsetTop + mast.offsetHeight + 6; b = open ? H - Math.min(H * 0.82, sheet.offsetHeight || H * 0.5) : H - 56; } else { l = Math.min(300, nav.offsetWidth + 28); r = open ? W - 420 : W; }
   const fw = Math.max(120, r - l), fh = Math.max(120, b - t), a = W / H; room = [l, t, r, b];
   view.tsx = ((l + r) / W) - 1; view.tsy = 1 - (t + b) / H;
   const rad = Math.min(0.8 * fh / H, 0.86 * a * fw / W);
@@ -268,7 +268,7 @@ function project(j) {
 function renderCard(p) {
   const img = p.projects.find((j) => j.image)?.image;
   const body = p.projects.length ? [...p.projects].sort(ORDER).map(project)
-    : [el('p', { class: 'ask' }, 'Someone asked for this one and nobody has started. It is yours to take.'), el('p', { class: 'acts' }, el('a', { class: 'go', href: DATA.add, rel: 'noopener' }, 'Start it'))];
+    : [el('p', { class: 'ask' }, 'Someone asked for this one and nobody has started. It is yours to take.'), el('p', { class: 'acts' }, el('a', { class: 'go', href: '#start' }, 'Start this city'))];
   card.replaceChildren(...[
     el('a', { class: 'x', href: '#', 'aria-label': 'Close' }, '×'),
     img ? el('img', { class: 'shot', src: img, alt: '', loading: 'lazy' }) : null,
@@ -293,10 +293,25 @@ function select(p, move = true) {
   frame();
   if (p && move) goto({ lat: clamp(p.lat, -80, 80), lon: p.lon, dist: near }); else if (!p && move) goto(whole(), 1.4);
 }
+// How to start a city: a panel where the card goes, at world.pja.fyi/#start. It is in the page already; this shows and hides it.
+let opener = null;
+function begin(on) {
+  if (on === !how.hidden) return;
+  how.hidden = !on; document.body.classList.toggle('picked', on || !!selected);
+  if (on) document.body.classList.remove('listing');
+  frame();
+  // reading moves to the panel when it opens, and back to the link that opened it when it closes
+  if (on) { how.scrollTop = 0; $('#start-h').focus({ preventScroll: true }); }
+  else if ((document.activeElement === document.body || how.contains(document.activeElement)) && opener?.isConnected) opener.focus();
+}
+addEventListener('click', (e) => { const a = e.target.closest?.('a[href="#start"]'); if (a) opener = a; });
 function route() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (id === 'ambient') return startAmbient();
-  const p = byId.get(id) ?? null; if (p !== selected) select(p);
+  const on = id === 'start', p = on ? null : byId.get(id) ?? null;
+  if (on && ambient) stopAmbient();
+  if (p !== selected) select(p, !on);
+  begin(on);
 }
 
 // ---------------------------------------------------------------- ambient: a slow tour of the places that are live
@@ -317,7 +332,8 @@ function nextStop() {
 }
 function startAmbient() {
   if (ambient || !TOUR.length) return;
-  select(null, false); ambient = { i: -1, at: null, timer: 0 }; document.body.classList.add('ambient'); cap.hidden = false; frame();
+  select(null, false); if (!how.hidden) { begin(false); history.replaceState(null, '', location.pathname + location.search); }
+  ambient = { i: -1, at: null, timer: 0 }; document.body.classList.add('ambient'); cap.hidden = false; frame();
   nextStop();
 }
 function stopAmbient() {
@@ -355,7 +371,7 @@ addEventListener('keydown', (e) => {
   const k = e.key.toLowerCase();
   if (ambient) { if (k !== 'shift') { stopAmbient(); e.preventDefault(); } return; }
   if (k === 'm') startAmbient();
-  else if (k === 'escape') { if (document.body.classList.contains('listing')) document.body.classList.remove('listing'); else if (selected) location.hash = ''; }
+  else if (k === 'escape') { if (document.body.classList.contains('listing')) document.body.classList.remove('listing'); else if (selected || !how.hidden) location.hash = ''; }
   else if (k.startsWith('arrow')) { const s = (view.dist - 1) * 14; fly = null; if (k === 'arrowleft') view.vlon = -s * 1.2; if (k === 'arrowright') view.vlon = s * 1.2; if (k === 'arrowup') view.vlat = s; if (k === 'arrowdown') view.vlat = -s; idleAt = performance.now() + 9000; e.preventDefault(); }
   else if (k === '+' || k === '=') view.dist = clamp(1 + (view.dist - 1) * 0.8, 1.9, wide * 1.25);
   else if (k === '-') view.dist = clamp(1 + (view.dist - 1) * 1.25, 1.9, wide * 1.25);

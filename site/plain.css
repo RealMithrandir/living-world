@@ -5,6 +5,10 @@ body::before,#globe,#pins,.credit,#b-list,#b-amb,.key,.mast .now,#card,#cap{disp
 .mast,#places,.foot{position:static;width:auto;max-width:720px;margin:0 auto;transform:none}
 .mast{padding:44px 22px 0;pointer-events:auto}
 .mast .lede{display:block}
+#start{display:block!important;position:static;width:auto;max-width:720px;max-height:none;margin:26px auto 0;padding:0 22px;overflow:visible;background:none;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;animation:none}
+#start .x{display:none}
+#start h2{font-size:24px}
+.steps{max-width:520px}
 #places{padding:6px 22px 20px;overflow:visible;max-height:none;background:none;border:0;border-radius:0;backdrop-filter:none}
 #places h2{margin-top:30px;font-size:12px}
 #places li{margin:14px 0}
