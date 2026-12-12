@@ -1,0 +1,24 @@
+{
+  "name": "Québec",
+  "place": "Québec, Canada",
+  "country": "CA",
+  "lat": 46.81235,
+  "lon": -71.20513,
+  "tz": "America/Toronto",
+  "added": "2026-12-09",
+  "projects": [
+    {
+      "title": "Québec vivant",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/marcgauthier0/living-quebec",
+      "maintainers": [
+        {
+          "github": "marcgauthier0"
+        }
+      ],
+      "summary": "A 3D atlas of Greater Québec City and Lévis with local mobility, roadwork, the St. Lawrence River and public infrastructure.",
+      "added": "2026-12-09"
+    }
+  ]
+}
