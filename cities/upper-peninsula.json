@@ -1,0 +1,24 @@
+{
+  "name": "Upper Peninsula",
+  "place": "Michigan, United States",
+  "country": "US",
+  "lat": 46.5436,
+  "lon": -87.3954,
+  "tz": "America/Detroit",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Upper Peninsula",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-michigan/tree/city/upper-peninsula",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Michigan's Upper Peninsula as one live region, from Ironwood to Marquette, Pictured Rocks, Tahquamenon Falls and the Soo Locks, with Lake Superior's ships.",
+      "added": "2026-12-19"
+    }
+  ]
+}
