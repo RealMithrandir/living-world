@@ -11,7 +11,7 @@
       "title": "Living Qatar",
       "kind": "living",
       "status": "building",
-      "repo": "https://github.com/im-hashim/living-michigan/tree/city/qatar",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/qatar",
       "maintainers": [
         {
           "github": "im-hashim"
