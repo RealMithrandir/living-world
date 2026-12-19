@@ -1,0 +1,24 @@
+{
+  "name": "Qatar",
+  "place": "Qatar",
+  "country": "QA",
+  "lat": 25.2867,
+  "lon": 51.5333,
+  "tz": "Asia/Qatar",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Qatar",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-michigan/tree/city/qatar",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "The whole Qatar peninsula as one live miniature, from West Bay and Lusail to Al Khor and the desert coast, labelled in English and Arabic, with aircraft over Hamad International.",
+      "added": "2026-12-19"
+    }
+  ]
+}
