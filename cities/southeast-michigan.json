@@ -1,0 +1,24 @@
+{
+  "name": "Southeast Michigan",
+  "place": "Michigan, United States",
+  "country": "US",
+  "lat": 42.6,
+  "lon": -83.35,
+  "tz": "America/Detroit",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Southeast Michigan",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-michigan/tree/city/southeast-michigan",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Saginaw and Port Huron to Monroe as one live region, with Ann Arbor, Flint and Windsor, city, campus and suburban buses, border crossings and the lakes from Huron to Erie.",
+      "added": "2026-12-19"
+    }
+  ]
+}
