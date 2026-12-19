@@ -1,0 +1,25 @@
+{
+  "name": "Makkah and Jeddah",
+  "place": "Makkah Province, Saudi Arabia",
+  "country": "SA",
+  "lat": 21.4225,
+  "lon": 39.8262,
+  "tz": "Asia/Riyadh",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Makkah and Jeddah",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-makkah.pages.dev",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/makkah-jeddah",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Makkah, Mina, Muzdalifah and Arafat with Jeddah's Al-Balad and corniche as one live miniature, labelled in English and Arabic, with aircraft over King Abdulaziz International.",
+      "added": "2026-12-19"
+    }
+  ]
+}
