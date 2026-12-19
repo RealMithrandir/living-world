@@ -11,7 +11,7 @@
       "title": "Living Hyderabad",
       "kind": "living",
       "status": "building",
-      "repo": "https://github.com/im-hashim/living-michigan/tree/living-hyderabad",
+      "repo": "https://github.com/im-hashim/living-maps/tree/living-hyderabad",
       "maintainers": [
         {
           "github": "im-hashim"
