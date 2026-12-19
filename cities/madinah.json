@@ -10,7 +10,8 @@
     {
       "title": "Living Madinah",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-madinah.pages.dev",
       "repo": "https://github.com/im-hashim/living-michigan/tree/city/madinah",
       "maintainers": [
         {
