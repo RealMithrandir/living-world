@@ -34,6 +34,21 @@
       ],
       "summary": "Toronto's open data as a city: TTC buses and streetcars at their live positions, flights, island ferries, Bike Share docks, weather alerts and a plain-English activity feed.",
       "added": "2026-12-18"
+    },
+    {
+      "title": "Living Toronto",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-toronto.verto-health-clone.workers.dev",
+      "repo": "https://github.com/mmillar/living-toronto",
+      "maintainers": [
+        {
+          "name": "Michael Millar",
+          "github": "mmillar"
+        }
+      ],
+      "summary": "TTC Flexity streetcars on their real rails, the CN Tower and Pearson's terminals, GO trains, 663,000 street trees and live aircraft, from Brampton to Whitby.",
+      "added": "2026-12-19"
     }
   ]
 }
