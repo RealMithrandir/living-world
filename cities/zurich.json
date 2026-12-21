@@ -14,11 +14,12 @@
       "url": "https://live.altehelvetia.ch",
       "maintainers": [
         {
-          "name": "Sammy Dave"
+          "name": "Sammy Dave",
+          "github": "seowebsq"
         }
       ],
       "summary": "A miniature Zürich on the city's open data: live planes, VBZ trams and buses, 52,000 buildings from the city's 3D roof model and a time slider back to 1800.",
-      "image": "https://live.altehelvetia.ch/media/social.jpg",
+      "image": "images/zurich.jpg",
       "added": "2026-12-18"
     }
   ]
