@@ -1,0 +1,27 @@
+{
+  "name": "Chattanooga",
+  "place": "Tennessee, United States",
+  "country": "US",
+  "lat": 35.0456,
+  "lon": -85.3097,
+  "tz": "America/New_York",
+  "added": "2026-12-22",
+  "projects": [
+    {
+      "title": "Living Chattanooga",
+      "kind": "living",
+      "status": "live",
+      "url": "https://chattanooga.twinfile.org",
+      "repo": "https://github.com/twinfile/living-chattanooga",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature Chattanooga that runs on the real city's live data, from the river to Lookout Mountain.",
+      "image": "https://chattanooga.twinfile.org/media/social.jpg",
+      "added": "2026-12-22"
+    }
+  ]
+}
