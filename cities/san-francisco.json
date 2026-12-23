@@ -5,5 +5,23 @@
   "lat": 37.7749,
   "lon": -122.4194,
   "tz": "America/Los_Angeles",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Bay Area",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/andrewjhuang/living-bay-area",
+      "maintainers": [
+        {
+          "name": "Andrew Huang",
+          "github": "andrewjhuang",
+          "url": "https://mapping-portfolio.vercel.app"
+        }
+      ],
+      "summary": "San Francisco, Oakland and San Jose in 3D from open map data, with live aircraft, ships and weather.",
+      "image": "images/san-francisco.jpg",
+      "added": "2026-12-22"
+    }
+  ]
 }
