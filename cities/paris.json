@@ -20,6 +20,20 @@
       "summary": "Paris and its suburbs from Versailles to Roissy: buildings, terrain, streets, trees and the Seine.",
       "image": "images/paris.jpg",
       "added": "2026-12-04"
+    },
+    {
+      "title": "Living Paris",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/CousinCombey/living-paris",
+      "maintainers": [
+        {
+          "name": "John Kouto",
+          "github": "CousinCombey"
+        }
+      ],
+      "summary": "Paris on its own open data: official IGN buildings, live planes, boats and Vélib' docks, trains on the timetable, and a Christmas film that ends in a snow globe.",
+      "added": "2026-12-23"
     }
   ]
 }
