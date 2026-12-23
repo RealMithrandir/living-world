@@ -1,0 +1,25 @@
+{
+  "name": "Halifax",
+  "place": "Nova Scotia, Canada",
+  "country": "CA",
+  "lat": 44.6488,
+  "lon": -63.5752,
+  "tz": "America/Halifax",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Halifax",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/ScottSyms/living-halifax",
+      "maintainers": [
+        {
+          "github": "ScottSyms"
+        }
+      ],
+      "summary": "Halifax and Dartmouth around the harbour and Bedford Basin, with live buses, ferries, ships, planes, weather and tide.",
+      "image": "images/halifax.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
