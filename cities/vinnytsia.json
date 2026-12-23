@@ -1,0 +1,26 @@
+{
+  "name": "Vinnytsia",
+  "place": "Vinnytsia Oblast, Ukraine",
+  "country": "UA",
+  "lat": 49.2331,
+  "lon": 28.4682,
+  "tz": "Europe/Kyiv",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Vinnytsia",
+      "kind": "living",
+      "status": "live",
+      "url": "https://vinnytsia.life",
+      "maintainers": [
+        {
+          "name": "Dmytro Bilukha",
+          "github": "MIt9"
+        }
+      ],
+      "summary": "A live 3D miniature of Vinnytsia: trams, trolleybuses, buses and weather on open data.",
+      "image": "images/vinnytsia.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
