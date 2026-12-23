@@ -15,8 +15,7 @@
       "maintainers": [
         {
           "name": "Andrew Huang",
-          "github": "andrewjhuang",
-          "url": "https://mapping-portfolio.vercel.app"
+          "github": "andrewjhuang"
         }
       ],
       "summary": "San Francisco, Oakland and San Jose in 3D from open map data, with live aircraft, ships and weather.",
