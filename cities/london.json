@@ -11,7 +11,7 @@
       "title": "Living London",
       "kind": "living",
       "status": "live",
-      "url": "https://london.twinfile.org",
+      "url": "https://london.city.living",
       "repo": "https://github.com/twinfile/living-london",
       "maintainers": [
         {
