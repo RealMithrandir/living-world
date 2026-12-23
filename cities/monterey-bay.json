@@ -1,0 +1,27 @@
+{
+  "name": "Monterey Bay",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 36.62,
+  "lon": -121.9,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Monterey Bay",
+      "kind": "living",
+      "status": "live",
+      "url": "https://monterey-bay.twinfile.org",
+      "repo": "https://github.com/twinfile/living-monterey-bay",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature Monterey Bay that runs on live tides, buoys and water quality, from Carmel to Santa Cruz.",
+      "image": "images/monterey-bay.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
