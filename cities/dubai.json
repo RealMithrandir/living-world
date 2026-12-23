@@ -1,0 +1,27 @@
+{
+  "name": "Dubai",
+  "place": "Dubai, United Arab Emirates",
+  "country": "AE",
+  "lat": 25.1972,
+  "lon": 55.2744,
+  "tz": "Asia/Dubai",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Dubai",
+      "kind": "living",
+      "status": "live",
+      "url": "https://dubai.twinfile.org",
+      "repo": "https://github.com/twinfile/living-dubai",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature Dubai that runs on the real city's live data, from the Creek to the Palm.",
+      "image": "images/dubai.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
