@@ -1,0 +1,27 @@
+{
+  "name": "Frankfurt",
+  "place": "Hesse, Germany",
+  "country": "DE",
+  "lat": 50.1109,
+  "lon": 8.6821,
+  "tz": "Europe/Berlin",
+  "added": "2026-12-24",
+  "projects": [
+    {
+      "title": "Living Frankfurt",
+      "kind": "living",
+      "status": "live",
+      "url": "https://frankfurt.airque.org",
+      "repo": "https://github.com/Jiahong-Que-9527/living-frankfurt",
+      "maintainers": [
+        {
+          "name": "Jiahong Que",
+          "github": "Jiahong-Que-9527",
+          "url": "https://airque.org"
+        }
+      ],
+      "summary": "A miniature Frankfurt with its skyline and airport: live aircraft arriving and departing, and light and weather that follow the real city.",
+      "added": "2026-12-24"
+    }
+  ]
+}
