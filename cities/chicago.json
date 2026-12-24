@@ -1,0 +1,26 @@
+{
+  "name": "Chicago",
+  "place": "Illinois, United States",
+  "country": "US",
+  "lat": 41.8819,
+  "lon": -87.6278,
+  "tz": "America/Chicago",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Chicago",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/RezaGhaeli/living-chicago",
+      "maintainers": [
+        {
+          "name": "Reza Ghaeli",
+          "github": "RezaGhaeli"
+        }
+      ],
+      "summary": "The whole city in 3D, from O'Hare to the far South Side, with heights counted from Lake Michigan. Live aircraft and transit are planned.",
+      "image": "images/chicago.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
