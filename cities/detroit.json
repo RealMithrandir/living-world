@@ -5,5 +5,21 @@
   "lat": 42.3314,
   "lon": -83.0458,
   "tz": "America/Detroit",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living Detroit",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-detroit.pages.dev",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/detroit",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Detroit and its riverfront with DDOT buses, the QLine, MoGo bikes, aircraft, freighters, river levels and border waits, on real data.",
+      "added": "2026-12-19"
+    }
+  ]
 }
