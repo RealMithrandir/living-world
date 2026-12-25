@@ -10,7 +10,8 @@
     {
       "title": "Living Southeast Michigan",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-michigan.pages.dev/southeast/",
       "repo": "https://github.com/im-hashim/living-maps/tree/city/southeast-michigan",
       "maintainers": [
         {
