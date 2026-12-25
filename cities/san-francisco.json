@@ -23,6 +23,21 @@
       "summary": "The Bay Area in 3D from Marin to San Jose, with live ships and weather, the real sun, BART lines and simulated street cars.",
       "image": "images/san-francisco.jpg",
       "added": "2026-12-19"
+    },
+    {
+      "title": "Living Bay Area",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/andrewjhuang/living-bay-area",
+      "maintainers": [
+        {
+          "name": "Andrew Huang",
+          "github": "andrewjhuang"
+        }
+      ],
+      "summary": "San Francisco, Oakland and San Jose in 3D from open map data, with live aircraft, ships and weather.",
+      "image": "images/san-francisco-living-bay-area.jpg",
+      "added": "2026-12-22"
     }
   ]
 }
