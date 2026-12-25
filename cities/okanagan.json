@@ -1,0 +1,24 @@
+{
+  "name": "Okanagan Valley",
+  "place": "British Columbia, Canada",
+  "country": "CA",
+  "lat": 49.8872,
+  "lon": -119.4965,
+  "tz": "America/Fort_Nelson",
+  "added": "2026-12-25",
+  "projects": [
+    {
+      "title": "Living Okanagan",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-okanagan.onrender.com",
+      "repo": "https://github.com/stmorris13-YLW/living-okanagan",
+      "maintainers": [
+        { "github": "stmorris13-YLW" }
+      ],
+      "summary": "The valley from Vernon through Kelowna to Penticton and up to Big White, with live buses, aircraft, lake levels, mountain snow, wildfires and highway cameras.",
+      "image": "https://raw.githubusercontent.com/stmorris13-YLW/living-okanagan/main/docs/media/kelowna-downtown.jpg",
+      "added": "2026-12-25"
+    }
+  ]
+}
