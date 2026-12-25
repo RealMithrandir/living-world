@@ -20,6 +20,21 @@
       ],
       "summary": "A live 3D miniature of Chicagoland, with the L, Metra and buses running on real transit data.",
       "added": "2026-12-19"
+    },
+    {
+      "title": "Living Chicago",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/RezaGhaeli/living-chicago",
+      "maintainers": [
+        {
+          "name": "Reza Ghaeli",
+          "github": "RezaGhaeli"
+        }
+      ],
+      "summary": "The whole city in 3D, from O'Hare to the far South Side, with live aircraft and transit planned.",
+      "image": "images/chicago.jpg",
+      "added": "2026-12-23"
     }
   ]
 }
