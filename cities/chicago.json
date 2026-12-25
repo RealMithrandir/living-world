@@ -1,0 +1,25 @@
+{
+  "name": "Chicago",
+  "place": "Illinois, United States",
+  "country": "US",
+  "lat": 41.8819,
+  "lon": -87.6278,
+  "tz": "America/Chicago",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Chicago",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/drkwntr1984/living-chicago",
+      "maintainers": [
+        {
+          "name": "Joseph Sanchez",
+          "github": "drkwntr1984"
+        }
+      ],
+      "summary": "A live 3D miniature of Chicagoland, with the L, Metra and buses running on real transit data.",
+      "added": "2026-12-19"
+    }
+  ]
+}
