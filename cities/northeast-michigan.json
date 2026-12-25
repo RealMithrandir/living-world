@@ -10,7 +10,8 @@
     {
       "title": "Living Northern Michigan",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-michigan.pages.dev/northern/",
       "repo": "https://github.com/im-hashim/living-maps/tree/city/northeast-michigan",
       "maintainers": [
         {
