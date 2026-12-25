@@ -5,5 +5,24 @@
   "lat": 37.7749,
   "lon": -122.4194,
   "tz": "America/Los_Angeles",
-  "added": "2026-12-04"
+  "added": "2026-12-04",
+  "projects": [
+    {
+      "title": "Living San Francisco Bay Area",
+      "kind": "living",
+      "status": "live",
+      "url": "https://andrewyao.app/living-sfbayarea/",
+      "repo": "https://github.com/andrewyao/living-sfbayarea/tree/sfbay",
+      "maintainers": [
+        {
+          "name": "Andrew Yao",
+          "github": "andrewyao",
+          "url": "https://andrewyao.app"
+        }
+      ],
+      "summary": "The Bay Area in 3D from Marin to San Jose, with live ships and weather, the real sun, BART lines and simulated street cars.",
+      "image": "images/san-francisco.jpg",
+      "added": "2026-12-19"
+    }
+  ]
 }
