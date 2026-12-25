@@ -1,0 +1,28 @@
+{
+  "name": "Kansas City",
+  "place": "Missouri and Kansas, United States",
+  "country": "US",
+  "lat": 39.0997,
+  "lon": -94.5786,
+  "tz": "America/Chicago",
+  "added": "2026-12-20",
+  "projects": [
+    {
+      "title": "Living Kansas City",
+      "kind": "living",
+      "status": "live",
+      "url": "https://livingkc.org",
+      "repo": "https://github.com/benjaminmbrown/living-kansas-city",
+      "maintainers": [
+        {
+          "name": "Benjamin M. Brown",
+          "github": "benjaminmbrown",
+          "url": "https://www.linkedin.com/in/benjaminmichaelbrown/"
+        }
+      ],
+      "summary": "Kansas City on both sides of the state line, from the river bluffs to all of Johnson County, with live aircraft, the real sky and weather.",
+      "image": "images/kansas-city.jpg",
+      "added": "2026-12-20"
+    }
+  ]
+}
