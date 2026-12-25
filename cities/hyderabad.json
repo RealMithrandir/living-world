@@ -1,0 +1,24 @@
+{
+  "name": "Hyderabad",
+  "place": "Telangana, India",
+  "country": "IN",
+  "lat": 17.385,
+  "lon": 78.4867,
+  "tz": "Asia/Kolkata",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Hyderabad",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-maps/tree/living-hyderabad",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Hyderabad from Charminar to HITEC City, with metro trains and city buses placed by their timetables and aircraft over Shamshabad.",
+      "added": "2026-12-19"
+    }
+  ]
+}
