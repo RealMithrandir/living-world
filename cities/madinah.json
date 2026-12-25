@@ -1,0 +1,25 @@
+{
+  "name": "Madinah",
+  "place": "Madinah Province, Saudi Arabia",
+  "country": "SA",
+  "lat": 24.4672,
+  "lon": 39.6111,
+  "tz": "Asia/Riyadh",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Madinah",
+      "kind": "living",
+      "status": "live",
+      "url": "https://living-madinah.pages.dev",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/madinah",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Madinah around the Prophet's Mosque, with Quba, Al-Qiblatayn and Mount Uhud, as one live miniature labelled in English and Arabic, with aircraft over its airport.",
+      "added": "2026-12-19"
+    }
+  ]
+}
