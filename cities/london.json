@@ -1,0 +1,27 @@
+{
+  "name": "London",
+  "place": "England, United Kingdom",
+  "country": "GB",
+  "lat": 51.508,
+  "lon": -0.1281,
+  "tz": "Europe/London",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living London",
+      "kind": "living",
+      "status": "live",
+      "url": "https://london.city.living",
+      "repo": "https://github.com/twinfile/living-london",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature London that runs on the real city's live data, from Westminster to Canary Wharf.",
+      "image": "images/london.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
