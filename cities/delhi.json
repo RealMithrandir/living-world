@@ -1,0 +1,27 @@
+{
+  "name": "Delhi",
+  "place": "Delhi, India",
+  "country": "IN",
+  "lat": 28.6129,
+  "lon": 77.2295,
+  "tz": "Asia/Kolkata",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Delhi",
+      "kind": "living",
+      "status": "live",
+      "url": "https://delhi.city.living",
+      "repo": "https://github.com/twinfile/living-delhi",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature Delhi that runs on the real city's live data, from India Gate to the Yamuna.",
+      "image": "images/delhi.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
