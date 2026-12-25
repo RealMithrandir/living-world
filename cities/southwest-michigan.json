@@ -1,0 +1,24 @@
+{
+  "name": "Southwest Michigan",
+  "place": "Michigan, United States",
+  "country": "US",
+  "lat": 42.9634,
+  "lon": -85.6681,
+  "tz": "America/Detroit",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Southwest Michigan",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/southwest-michigan",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "Grand Rapids, Lansing, Kalamazoo, Holland and Muskegon as one live region, with city and campus buses, Amtrak, the Grand River and the Lake Michigan shore.",
+      "added": "2026-12-19"
+    }
+  ]
+}
