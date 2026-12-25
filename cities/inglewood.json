@@ -1,0 +1,27 @@
+{
+  "name": "Inglewood",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 33.9535,
+  "lon": -118.3392,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-22",
+  "projects": [
+    {
+      "title": "Living Inglewood",
+      "kind": "living",
+      "status": "live",
+      "url": "https://inglewood.city.living",
+      "repo": "https://github.com/twinfile/living-inglewood",
+      "maintainers": [
+        {
+          "name": "West Lane",
+          "github": "westlane"
+        }
+      ],
+      "summary": "A miniature Inglewood that runs on the real city's live data, from SoFi Stadium to the Pacific.",
+      "image": "images/inglewood.jpg",
+      "added": "2026-12-22"
+    }
+  ]
+}
