@@ -10,7 +10,8 @@
     {
       "title": "Living Hyderabad",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-hyderabad.pages.dev",
       "repo": "https://github.com/im-hashim/living-maps/tree/living-hyderabad",
       "maintainers": [
         {
