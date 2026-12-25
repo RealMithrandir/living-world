@@ -1,0 +1,27 @@
+{
+  "name": "Phoenix",
+  "place": "Arizona, United States",
+  "country": "US",
+  "lat": 33.4484,
+  "lon": -112.074,
+  "tz": "America/Phoenix",
+  "added": "2026-12-23",
+  "projects": [
+    {
+      "title": "Living Phoenix",
+      "kind": "living",
+      "status": "live",
+      "url": "https://phoenix.nextlab.bot",
+      "repo": "https://github.com/munnerley/living-phoenix",
+      "maintainers": [
+        {
+          "name": "Dan Munnerley",
+          "github": "munnerley"
+        }
+      ],
+      "summary": "The whole valley in live 3D, from Buckeye to the Superstitions: Valley Metro buses and light rail, flights, weather alerts, desert mountains, and saguaros and palms among the trees.",
+      "image": "images/phoenix.jpg",
+      "added": "2026-12-23"
+    }
+  ]
+}
