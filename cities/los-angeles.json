@@ -1,0 +1,27 @@
+{
+  "name": "Los Angeles",
+  "place": "California, United States",
+  "country": "US",
+  "lat": 34.0522,
+  "lon": -118.2437,
+  "tz": "America/Los_Angeles",
+  "added": "2026-12-21",
+  "projects": [
+    {
+      "title": "Living Los Angeles",
+      "kind": "living",
+      "status": "live",
+      "url": "https://losangeles.ajgeo.org",
+      "repo": "https://github.com/GeorgePosey/living-LA",
+      "maintainers": [
+        {
+          "name": "Alex Banh",
+          "github": "GeorgePosey"
+        }
+      ],
+      "summary": "A miniature Los Angeles that runs on the real city's data.",
+      "image": "images/los-angeles.jpg",
+      "added": "2026-12-21"
+    }
+  ]
+}
