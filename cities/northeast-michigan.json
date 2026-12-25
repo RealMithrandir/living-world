@@ -1,0 +1,24 @@
+{
+  "name": "Northern Michigan",
+  "place": "Michigan, United States",
+  "country": "US",
+  "lat": 44.7631,
+  "lon": -85.6206,
+  "tz": "America/Detroit",
+  "added": "2026-12-19",
+  "projects": [
+    {
+      "title": "Living Northern Michigan",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/im-hashim/living-maps/tree/city/northeast-michigan",
+      "maintainers": [
+        {
+          "github": "im-hashim"
+        }
+      ],
+      "summary": "The northern Lower Peninsula as one live region, from Bay City and Ludington to Traverse City, Sleeping Bear, Petoskey, Alpena and the Mackinac Bridge.",
+      "added": "2026-12-19"
+    }
+  ]
+}
