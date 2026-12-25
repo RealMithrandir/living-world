@@ -10,7 +10,8 @@
     {
       "title": "Living Southwest Michigan",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://living-michigan.pages.dev/southwest/",
       "repo": "https://github.com/im-hashim/living-maps/tree/city/southwest-michigan",
       "maintainers": [
         {
