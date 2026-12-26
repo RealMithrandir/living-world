@@ -1,0 +1,26 @@
+{
+  "name": "Cape Cod and the Islands",
+  "place": "Massachusetts, United States",
+  "country": "US",
+  "lat": 41.6525,
+  "lon": -70.2835,
+  "tz": "America/New_York",
+  "added": "2026-12-26",
+  "projects": [
+    {
+      "title": "Living Cape Cod",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/andrewjhuang/living-cape-cod",
+      "maintainers": [
+        {
+          "name": "Andrew Huang",
+          "github": "andrewjhuang"
+        }
+      ],
+      "summary": "Cape Cod, Martha's Vineyard and Nantucket in 3D from open map data, with live ships, aircraft and weather, and the Cape and island bus routes.",
+      "image": "images/cape-cod.jpg",
+      "added": "2026-12-26"
+    }
+  ]
+}
