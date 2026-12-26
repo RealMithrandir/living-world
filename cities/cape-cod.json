@@ -10,7 +10,8 @@
     {
       "title": "Living Cape Cod",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://livingcapecod.duckdns.org",
       "repo": "https://github.com/andrewjhuang/living-cape-cod",
       "maintainers": [
         {
