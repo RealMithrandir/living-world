@@ -27,7 +27,8 @@
     {
       "title": "Living Bay Area",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://livingbayarea.duckdns.org",
       "repo": "https://github.com/andrewjhuang/living-bay-area",
       "maintainers": [
         {
