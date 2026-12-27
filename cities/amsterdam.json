@@ -1,0 +1,25 @@
+{
+  "name": "Amsterdam",
+  "place": "North Holland, Netherlands",
+  "country": "NL",
+  "lat": 52.3731,
+  "lon": 4.8922,
+  "tz": "Europe/Amsterdam",
+  "added": "2026-12-27",
+  "projects": [
+    {
+      "title": "Living Amsterdam",
+      "kind": "living",
+      "status": "building",
+      "repo": "https://github.com/RealMithrandir/living-boston",
+      "maintainers": [
+        {
+          "name": "Caroline Heath"
+        }
+      ],
+      "summary": "Amsterdam's canals, trams and ferries in live 3D, with old maps back to 1625 and streets you can walk.",
+      "image": "images/amsterdam.jpg",
+      "added": "2026-12-27"
+    }
+  ]
+}
