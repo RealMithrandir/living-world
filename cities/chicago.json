@@ -24,7 +24,8 @@
     {
       "title": "Living Chicago",
       "kind": "living",
-      "status": "building",
+      "status": "live",
+      "url": "https://srv2316414.hstgr.cloud",
       "repo": "https://github.com/RezaGhaeli/living-chicago",
       "maintainers": [
         {
@@ -32,8 +33,7 @@
           "github": "RezaGhaeli"
         }
       ],
-      "summary": "The whole city in 3D, from O'Hare to the far South Side, with live aircraft and transit planned.",
-      "image": "images/chicago.jpg",
+      "summary": "The whole city in 3D, from O'Hare to the far South Side, with live aircraft, road speeds and traffic incidents.",      "image": "images/chicago.jpg",
       "added": "2026-12-23"
     }
   ]
