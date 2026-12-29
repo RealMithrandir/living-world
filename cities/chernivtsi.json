@@ -1,0 +1,27 @@
+{
+  "name": "Chernivtsi",
+  "place": "Chernivtsi Oblast, Ukraine",
+  "country": "UA",
+  "lat": 48.292,
+  "lon": 25.935,
+  "tz": "Europe/Kyiv",
+  "added": "2026-12-29",
+  "projects": [
+    {
+      "title": "Living Chernivtsi",
+      "kind": "related",
+      "status": "live",
+      "url": "https://chernivtsi.denysdovhan.com/",
+      "maintainers": [
+        {
+          "name": "Denys Dovhan",
+          "github": "denysdovhan",
+          "url": "https://denysdovhan.com"
+        }
+      ],
+      "summary": "Explore Chernivtsi’s historic centre in 3D with live weather and real-time bus and trolleybus positions.",
+      "image": "images/chernivtsi.jpg",
+      "added": "2026-12-29"
+    }
+  ]
+}
