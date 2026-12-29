@@ -1,0 +1,27 @@
+{
+  "name": "Chernivtsi",
+  "place": "Chernivtsi Oblast, Ukraine",
+  "country": "UA",
+  "lat": 48.292,
+  "lon": 25.935,
+  "tz": "Europe/Kyiv",
+  "added": "2026-12-29",
+  "projects": [
+    {
+      "title": "Living Chernivtsi",
+      "kind": "related",
+      "status": "live",
+      "url": "https://chernivtsi.app/",
+      "maintainers": [
+        {
+          "name": "Denys Dovhan",
+          "github": "denysdovhan",
+          "url": "https://denysdovhan.com"
+        }
+      ],
+      "summary": "Explore Chernivtsi in 3D with finely modelled historic buildings, live weather, changing seasons, GPS-tracked buses and trolleybuses, trains on real timetables, and simulated traffic and pedestrians.",
+      "image": "images/chernivtsi.jpg",
+      "added": "2026-12-29"
+    }
+  ]
+}
