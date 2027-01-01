@@ -23,6 +23,22 @@
       "summary": "A live 3D Prague with official IPR buildings, PID metro, trams, buses and departure boards, LKPR flights, Vltava gauges, rain radar, historical maps and EN/CS UI.",
       "image": "images/prague.jpg",
       "added": "2026-12-16"
+    },
+    {
+      "title": "Czech LajFFF",
+      "kind": "related",
+      "status": "live",
+      "url": "https://app.czech-lajfff.rhiz3k.dev/",
+      "repo": "https://github.com/czech-lajfff/czech-lajfff",
+      "maintainers": [
+        {
+          "name": "Rhiz3K",
+          "github": "Rhiz3K",
+          "url": "https://x.com/Rhiz3K"
+        }
+      ],
+      "summary": "A free, open-source 3D browser simulation of Prague where you can walk, cycle, drive, sail, fly or ride public transport on its real timetables.",
+      "added": "2027-01-01"
     }
   ]
 }
